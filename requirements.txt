@@ -1,0 +1,3 @@
+libsql-client
+python-dotenv
+streamlit
